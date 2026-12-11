@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T05:25:30.629Z",
+  "generated_at": "2026-12-11T05:27:10.568Z",
   "items": {
     "problem:1268": {
       "kind": "problem",
@@ -63,6 +63,19 @@
       "path": "problems/1271-tensor-puzzle-extract-the-diagonal",
       "first_solved_at": "2026-12-11T05:25:29.857Z",
       "last_pushed_at": "2026-12-11T05:25:29.857Z",
+      "language": "python",
+      "lines": 8
+    },
+    "problem:1272": {
+      "kind": "problem",
+      "id": "1272",
+      "title": "Tensor Puzzle: Identity Matrix from Comparisons",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1272",
+      "path": "problems/1272-tensor-puzzle-identity-matrix-from-comparisons",
+      "first_solved_at": "2026-12-11T05:27:09.697Z",
+      "last_pushed_at": "2026-12-11T05:27:09.697Z",
       "language": "python",
       "lines": 8
     }
