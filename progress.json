@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T05:34:46.560Z",
+  "generated_at": "2026-12-11T05:37:34.455Z",
   "items": {
     "problem:1268": {
       "kind": "problem",
@@ -115,6 +115,19 @@
       "path": "problems/1274-tensor-puzzle-cumulative-sum-via-triangular-matmul",
       "first_solved_at": "2026-12-11T05:34:45.878Z",
       "last_pushed_at": "2026-12-11T05:34:45.878Z",
+      "language": "python",
+      "lines": 9
+    },
+    "problem:1281": {
+      "kind": "problem",
+      "id": "1281",
+      "title": "Tensor Puzzle: Sequence Mask by Lengths",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1281",
+      "path": "problems/1281-tensor-puzzle-sequence-mask-by-lengths",
+      "first_solved_at": "2026-12-11T05:37:33.777Z",
+      "last_pushed_at": "2026-12-11T05:37:33.777Z",
       "language": "python",
       "lines": 9
     }
